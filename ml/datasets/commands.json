@@ -1,0 +1,163 @@
+[
+    {
+        "text": "open calculator",
+        "intent": "OPEN_APP",
+        "slots": {
+            "app_name": "calculator"
+        }
+    },
+    {
+        "text": "launch browser",
+        "intent": "OPEN_APP",
+        "slots": {
+            "app_name": "browser"
+        }
+    },
+    {
+        "text": "start notepad",
+        "intent": "OPEN_APP",
+        "slots": {
+            "app_name": "notepad"
+        }
+    },
+    {
+        "text": "open spotify",
+        "intent": "OPEN_APP",
+        "slots": {
+            "app_name": "spotify"
+        }
+    },
+    {
+        "text": "search for python tutorials",
+        "intent": "WEB_SEARCH",
+        "slots": {
+            "query": "python tutorials"
+        }
+    },
+    {
+        "text": "google weather today",
+        "intent": "WEB_SEARCH",
+        "slots": {
+            "query": "weather today"
+        }
+    },
+    {
+        "text": "find funny cats",
+        "intent": "WEB_SEARCH",
+        "slots": {
+            "query": "funny cats"
+        }
+    },
+    {
+        "text": "shutdown computer",
+        "intent": "SYSTEM_CONTROL",
+        "slots": {
+            "action": "shutdown"
+        }
+    },
+    {
+        "text": "restart pc",
+        "intent": "SYSTEM_CONTROL",
+        "slots": {
+            "action": "restart"
+        }
+    },
+    {
+        "text": "turn off system",
+        "intent": "SYSTEM_CONTROL",
+        "slots": {
+            "action": "shutdown"
+        }
+    },
+    {
+        "text": "volume up",
+        "intent": "VOLUME_CONTROL",
+        "slots": {
+            "action": "up"
+        }
+    },
+    {
+        "text": "increase volume",
+        "intent": "VOLUME_CONTROL",
+        "slots": {
+            "action": "up"
+        }
+    },
+    {
+        "text": "volume down",
+        "intent": "VOLUME_CONTROL",
+        "slots": {
+            "action": "down"
+        }
+    },
+    {
+        "text": "decrease volume",
+        "intent": "VOLUME_CONTROL",
+        "slots": {
+            "action": "down"
+        }
+    },
+    {
+        "text": "mute sound",
+        "intent": "VOLUME_CONTROL",
+        "slots": {
+            "action": "mute"
+        }
+    },
+    {
+        "text": "open youtube",
+        "intent": "OPEN_WEBSITE",
+        "slots": {
+            "url": "youtube.com"
+        }
+    },
+    {
+        "text": "go to google",
+        "intent": "OPEN_WEBSITE",
+        "slots": {
+            "url": "google.com"
+        }
+    },
+    {
+        "text": "visit reddit dot com",
+        "intent": "OPEN_WEBSITE",
+        "slots": {
+            "url": "reddit.com"
+        }
+    },
+    {
+        "text": "close calculator",
+        "intent": "CLOSE_APP",
+        "slots": {
+            "app_name": "calculator"
+        }
+    },
+    {
+        "text": "exit browser",
+        "intent": "CLOSE_APP",
+        "slots": {
+            "app_name": "browser"
+        }
+    },
+    {
+        "text": "stop spotify",
+        "intent": "CLOSE_APP",
+        "slots": {
+            "app_name": "spotify"
+        }
+    },
+    {
+        "text": "kill terminal",
+        "intent": "CLOSE_APP",
+        "slots": {
+            "app_name": "terminal"
+        }
+    },
+    {
+        "text": "create file test dot txt",
+        "intent": "OPEN_APP",
+        "slots": {
+            "app_name": "text editor and write test"
+        }
+    }
+]

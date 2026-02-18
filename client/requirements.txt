@@ -1,0 +1,9 @@
+requests
+sounddevice
+numpy
+scipy
+pyaudio
+keyboard
+pyautogui
+SpeechRecognition
+
